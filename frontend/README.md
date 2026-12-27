@@ -153,10 +153,7 @@ npm run dev
 ### Building for Production
 
 ```bash
-# Build and copy to ../data/ for ESP32
-npm run build:esp32
-
-# Or just build to dist/
+# Builds to dist/, which PlatformIO uploads (data_dir = frontend/dist)
 npm run build
 ```
 
@@ -165,7 +162,7 @@ The build process:
 2. Minifies JS/CSS with Terser (2-pass optimization)
 3. Generates gzip-compressed files
 4. Splits code into optimized chunks
-5. Copies to `../data/` for ESP32 upload
+5. Writes to `dist/`, the folder PlatformIO uploads to the ESP32
 
 ## 📦 Building for ESP32
 
@@ -197,7 +194,7 @@ data/
 
 ### Uploading to ESP32
 
-1. Build the frontend: `npm run build:esp32`
+1. Build the frontend: `npm run build`
 2. Use PlatformIO or Arduino IDE to upload SPIFFS/LittleFS
 3. Access the web UI at `http://[ESP32_IP]/`
 

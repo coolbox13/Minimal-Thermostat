@@ -12,7 +12,7 @@
  *
  * This namespace stores watchdog-specific state and recovery tracking:
  * - reboot_reason: Last reboot cause (watchdog, manual, etc.)
- * - consecutive_resets: Counter for watchdog-triggered reboots
+ * - wd_resets: Counter for watchdog-triggered reboots
  * - safe_mode_flag: Safe mode activation state
  *
  * Separate from ConfigManager's "thermostat" namespace to isolate recovery
@@ -23,7 +23,8 @@
  */
 #define PREF_NAMESPACE "watchdog"
 #define PREF_REBOOT_REASON "reboot_reason"
-#define PREF_CONSECUTIVE_RESETS "consecutive_resets"
+// NVS keys are limited to 15 characters; a longer key silently fails to store.
+#define PREF_CONSECUTIVE_RESETS "wd_resets"
 
 WatchdogManager::WatchdogManager() 
   : systemWatchdogEnabled(false),
