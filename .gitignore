@@ -39,11 +39,11 @@ __pycache__/
 docs_not_included/
 *~
 
-# Ignore Claude Code documentation
+# Assistant instructions stay local
 CLAUDE.md
-
-# Ignore Claude Code local settings
-.claude/settings.local.json
+CLAUDE.local.md
+AGENTS.md
+.claude/
 
 # Ignore generated Doxygen documentation (regenerate with: doxygen Doxyfile)
 docs/doxygen/
