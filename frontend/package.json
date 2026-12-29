@@ -10,22 +10,25 @@
     "copy-to-data": "cp -r dist/* ../data/"
   },
   "dependencies": {
-    "@headlessui/react": "^2.2.9",
-    "framer-motion": "^12.23.24",
+    "@headlessui/react": "^2.2.10",
+    "framer-motion": "^15.0.3",
     "htm": "^3.1.1",
-    "preact": "^10.27.2",
+    "preact": "^11.3.0",
     "preact-router": "^4.1.2",
-    "react-hot-toast": "^2.6.0",
+    "react-hot-toast": "^2.6.1",
     "uplot": "^1.6.32"
   },
   "devDependencies": {
-    "@preact/preset-vite": "^2.10.2",
-    "@tailwindcss/postcss": "^4.1.17",
-    "autoprefixer": "^10.4.22",
-    "postcss": "^8.5.6",
-    "tailwindcss": "^4.1.17",
-    "terser": "^5.44.1",
-    "vite": "^7.2.4",
+    "@preact/preset-vite": "^2.10.6",
+    "@tailwindcss/postcss": "^4.3.5",
+    "autoprefixer": "^10.7.1",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^4.3.5",
+    "terser": "^5.51.4",
+    "vite": "^8.4.6",
     "vite-plugin-compression": "^0.5.1"
+  },
+  "overrides": {
+    "node-html-parser": "^9.0.25"
   }
 }
